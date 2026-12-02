@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "Public Sans Variable", sans-serif;
+}
+
+@layer components {
+  .card {
+    @apply rounded bg-white p-4 shadow;
+  }
+
+  .container {
+    @apply mx-auto flex max-w-6xl gap-4 p-6;
+  }
+}
